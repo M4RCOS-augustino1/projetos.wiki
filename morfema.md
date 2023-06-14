@@ -1,6 +1,6 @@
 <DOCTYPE html>
 <link rel="stylesheet" href="style.css">
-<title>Morfema</title>
+<tittle>Morfema</tittle>
 <html>
 <body>
 <a href="index.html">volta</a>
